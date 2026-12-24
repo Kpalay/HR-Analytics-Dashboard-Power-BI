@@ -11,7 +11,7 @@ using interactive filters for education, gender, marital status and employment t
 **Data:** AI-generated (synthetic) dataset, created for learning and portfolio purposes.
 
 ## Dashboard Preview
-![HR Analytics Dashboard](images/hr_dashboard_overview.png)
+![HR Analytics Dashboard](hr_dashboard_overview.png)
 ## Business Questions
 - What is the overall attrition rate?
 - Which departments, job roles and age groups lose the most employees?
